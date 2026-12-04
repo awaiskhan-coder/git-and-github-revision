@@ -67,3 +67,18 @@ li {
 .delete-btn {
     background: #dc2626;
 }
+
+/* Dark Mode Feature */
+
+body.dark-mode {
+    background: #0f172a;
+    color: white;
+}
+
+.dark-mode .container {
+    background: #1e293b;
+}
+
+.dark-mode h1 {
+    color: white;
+}
